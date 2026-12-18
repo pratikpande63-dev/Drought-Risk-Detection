@@ -15,7 +15,7 @@ st.title("🌦️ Drought Risk Prediction System")
 st.write("Machine Learning Based Drought Risk Analysis")
 
 MODEL_FILE = "drought_risk_model.joblib"
-DATA_FILE = "drought_risk_700_rows.csv"
+DATA_FILE = "drought_risk_dataset.csv"
 HISTORY_FILE = "drought_prediction_history.csv"
 
 # Load model
